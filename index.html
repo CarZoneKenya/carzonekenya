@@ -313,6 +313,24 @@ footer p {
   .btn-outline { margin: 12px 0 0; }
   section { padding: 50px 6%; }
 }
+  /* Category product images */
+.product-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+    border-radius: 10px 10px 0 0;
+}
+
+.product {
+    overflow: hidden;
+    border-radius: 10px;
+    background: white;
+}
+
+.product-info {
+    padding: 20px;
+}
 </style>
 </head>
 
@@ -402,57 +420,69 @@ footer p {
       onkeyup="searchProducts()">
   </div>
 
-  <div class="product-grid" id="productGrid">
+<div class="product-grid" id="productGrid">
 
-    <div class="product">
-      <div class="product-info">
-        <h3>Car Accessories</h3>
-        <p>Explore accessories that enhance your vehicle's style and functionality.</p>
-        <a class="btn" href="#" onclick="askAbout('Car Accessories');return false;">ENQUIRE NOW</a>
-      </div>
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600"
+         alt="Car accessories" class="product-image">
+    <div class="product-info">
+      <h3>Car Accessories</h3>
+      <p>Explore accessories that enhance your vehicle's style and functionality.</p>
+      <a class="btn" href="#" onclick="askAbout('Car Accessories');return false;">ENQUIRE NOW</a>
     </div>
-
-    <div class="product">
-      <div class="product-info">
-        <h3>Seat Covers & Organizers</h3>
-        <p>Discover interior comfort and practical storage solutions.</p>
-        <a class="btn" href="#" onclick="askAbout('Seat Covers & Organizers');return false;">ENQUIRE NOW</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-info">
-        <h3>Car Cleaning Kits</h3>
-        <p>Everything you need to keep your vehicle clean and presentable.</p>
-        <a class="btn" href="#" onclick="askAbout('Car Cleaning Kits');return false;">ENQUIRE NOW</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-info">
-        <h3>Car Perfumes & Fresheners</h3>
-        <p>Give your vehicle a pleasant and refreshing atmosphere.</p>
-        <a class="btn" href="#" onclick="askAbout('Car Perfumes & Fresheners');return false;">ENQUIRE NOW</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-info">
-        <h3>Steering Wheel Covers</h3>
-        <p>Add comfort, grip and personality to your steering wheel.</p>
-        <a class="btn" href="#" onclick="askAbout('Steering Wheel Covers');return false;">ENQUIRE NOW</a>
-      </div>
-    </div>
-
-    <div class="product">
-      <div class="product-info">
-        <h3>Car Mats</h3>
-        <p>Protect and enhance your vehicle's interior flooring.</p>
-        <a class="btn" href="#" onclick="askAbout('Car Mats');return false;">ENQUIRE NOW</a>
-      </div>
-    </div>
-
   </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1507136566006-cfc505b114fc?w=600"
+         alt="Car interior and seats" class="product-image">
+    <div class="product-info">
+      <h3>Seat Covers & Organizers</h3>
+      <p>Discover interior comfort and practical storage solutions.</p>
+      <a class="btn" href="#" onclick="askAbout('Seat Covers & Organizers');return false;">ENQUIRE NOW</a>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1607860108855-64acf2078ed9?w=600"
+         alt="Car cleaning" class="product-image">
+    <div class="product-info">
+      <h3>Car Cleaning Kits</h3>
+      <p>Everything you need to keep your vehicle clean and presentable.</p>
+      <a class="btn" href="#" onclick="askAbout('Car Cleaning Kits');return false;">ENQUIRE NOW</a>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1547887538-e3a2f32cb1cc?w=600"
+         alt="Fragrance products" class="product-image">
+    <div class="product-info">
+      <h3>Car Perfumes & Fresheners</h3>
+      <p>Give your vehicle a pleasant and refreshing atmosphere.</p>
+      <a class="btn" href="#" onclick="askAbout('Car Perfumes & Fresheners');return false;">ENQUIRE NOW</a>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?w=600"
+         alt="Car steering wheel" class="product-image">
+    <div class="product-info">
+      <h3>Steering Wheel Covers</h3>
+      <p>Add comfort, grip and personality to your steering wheel.</p>
+      <a class="btn" href="#" onclick="askAbout('Steering Wheel Covers');return false;">ENQUIRE NOW</a>
+    </div>
+  </div>
+
+  <div class="product">
+    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=600"
+         alt="Car interior" class="product-image">
+    <div class="product-info">
+      <h3>Car Mats</h3>
+      <p>Protect and enhance your vehicle's interior flooring.</p>
+      <a class="btn" href="#" onclick="askAbout('Car Mats');return false;">ENQUIRE NOW</a>
+    </div>
+  </div>
+
+</div>
 
   <div style="text-align:center;margin-top:35px;">
     <p>Looking for something specific?</p>
